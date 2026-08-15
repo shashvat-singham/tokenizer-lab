@@ -2,7 +2,7 @@
 
 **Every LLM bill is a token count. This counts them properly — and shows where they come from.**
 
-▶ **Live: https://tokenizer-lab.vercel.app**
+▶ **Live: https://bpe-tokenizer-lab.vercel.app**
 
 ---
 
