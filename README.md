@@ -1,10 +1,20 @@
+<div align="center">
+<!-- hero -->
+
 # Tokenizer Lab
 
 **Every LLM bill is a token count. This counts them properly — and shows where they come from.**
 
-▶ **Live: https://bpe-tokenizer-lab.vercel.app**
+[![Live demo](https://img.shields.io/badge/Live%20demo-tokenizer--lab--mauve.vercel.app-2ea44f?style=for-the-badge&logo=vercel&logoColor=white)](https://tokenizer-lab-mauve.vercel.app)
 
----
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+
+<a href="https://tokenizer-lab-mauve.vercel.app"><img src="docs/demo/demo.gif" alt="Tokenizer Lab in action" width="880"></a>
+
+<sub>Recorded on the live site · <a href="docs/demo/demo.mp4">full-quality video (MP4)</a></sub>
+
+<!-- /hero -->
+</div>
 
 ## What it is
 
@@ -45,3 +55,20 @@ npm install
 npm run dev
 npm test        # GPT-2 parity, round-trips (Hindi/emoji/code), training determinism & compression
 ```
+
+## Tech stack
+
+Next.js · React · TypeScript · Vitest · Vercel
+
+## Project structure
+
+| Path | What it holds |
+|---|---|
+| `app/` | Next.js App Router: pages, layouts and API routes |
+| `components/` | React UI components |
+| `engine/` | Core logic, framework-free and unit-tested |
+| `public/` | Static assets served as-is |
+
+## Deployment
+
+Deployed on Vercel from this repository: every push to the production branch ships automatically, and pushes that only touch this README or `docs/demo/` are skipped.
